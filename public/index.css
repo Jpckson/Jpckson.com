@@ -377,6 +377,10 @@ footer img {
     width: 20px;
 }
 
+.attributes {
+    margin-top: 12px;
+}
+
 @media (max-width: 1080px) {
 
     header span {
